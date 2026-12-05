@@ -1,0 +1,6 @@
+[font]
+normal = { family = "GoMono Nerd Font Propo", style = "Regular" }
+size = 16
+
+[colors.primary]
+background = "#000000"
